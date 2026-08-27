@@ -1,6 +1,6 @@
 </> Markdown
 # Perfil personal
-![Foto personal](Natalya_Londoño/foto.png)
+![Foto personal](Natalya_Londoño/Foto.png)
 ## Nombre
 Alisson Natalya Londoño Sabogal
 ## Rol en la industria
